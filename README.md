@@ -2,11 +2,11 @@
 
 Robotics & Physical AI Software Engineer at Samsung Electronics, Seoul.
 
-**Robots that learn in simulation and act in the real world.** Hardware, control, AI, software — one system.
+**Bridging control and learning for real-world robotics.**
 
-Graduate school: built a powered prosthesis end to end — hardware, PCB, controller, drive software, impedance control, sim-to-real. Then deployed missile systems at LIG Nex1 and on-device vision AI at Samsung. Now fusing all of it in Robotics & Physical AI.
+Graduate school: built a powered lower-limb prosthesis end to end — actuator design, hardware, PCB, controller, drive software, impedance control, sim-to-real. Then deployed defense systems at LIG Nex1 and deep learning for mobile imaging at Samsung (on-device AI, real-time camera systems). Now bringing control and learning together in Robotics & Physical AI.
 
-**Research interests:** Sim-to-Real · Reinforcement Learning · Imitation Learning · Robot Control · Impedance Control · Isaac Sim / Isaac Lab · MuJoCo · ROS 2
+**Research interests:** Learning-Based Control · Robot Learning · Sim-to-Real · Reinforcement & Imitation Learning · Impedance Control · Deep Learning · On-Device AI
 
 **Publication:** Kyeongmin Kim and Young Sam Lee, “[Implementation of Mass-Independent Impedance Control for RFSEA Using a Linkage Arm](https://doi.org/10.1109/ACCESS.2019.2932091),” *IEEE Access*, vol. 7, pp. 104823–104832, 2019. Companion simulation: [rfsea-mass-independent-impedance](https://github.com/Rhinoogm/rfsea-mass-independent-impedance)
 
